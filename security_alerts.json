@@ -1,0 +1,21 @@
+{
+  "genere_le": "2026-12-19T12:45:45.700958+00:00",
+  "fichier_analyse": "sample_auth.log",
+  "nombre_alertes": 2,
+  "alertes": [
+    {
+      "severite": "CRITICAL",
+      "regle": "INTRUSION_APRES_FORCE_BRUTE",
+      "ip_source": "185.220.101.42",
+      "compte_cible": "root",
+      "horodatage": "Dec 19 08:12:12",
+      "echecs_prealables": 5
+    },
+    {
+      "severite": "HIGH",
+      "regle": "FORCE_BRUTE_SSH",
+      "ip_source": "185.220.101.42",
+      "tentatives_echouees": 5
+    }
+  ]
+}

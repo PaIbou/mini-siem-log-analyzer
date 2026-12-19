@@ -1,0 +1,9 @@
+Dec 19 08:12:01 server-prod sshd[1021]: Failed password for invalid user admin from 185.220.101.42 port 54321 ssh2
+Dec 19 08:12:03 server-prod sshd[1022]: Failed password for root from 185.220.101.42 port 54322 ssh2
+Dec 19 08:12:05 server-prod sshd[1023]: Failed password for root from 185.220.101.42 port 54323 ssh2
+Dec 19 08:12:07 server-prod sshd[1024]: Failed password for root from 185.220.101.42 port 54324 ssh2
+Dec 19 08:12:09 server-prod sshd[1025]: Failed password for root from 185.220.101.42 port 54325 ssh2
+Dec 19 08:12:12 server-prod sshd[1026]: Accepted password for root from 185.220.101.42 port 54326 ssh2
+Dec 19 09:05:14 server-prod sshd[1105]: Accepted publickey for ikante from 192.168.1.15 port 49812 ssh2
+Dec 19 10:41:20 server-prod sshd[1210]: Failed password for invalid user ubuntu from 45.33.32.156 port 38910 ssh2
+Dec 19 10:41:22 server-prod sshd[1211]: Failed password for invalid user postgres from 45.33.32.156 port 38911 ssh2
